@@ -35,6 +35,18 @@
    "size": 74649600,
    "sha256": "12c957da53bb97d4f08cb485cf6377da840cb57618ad3dd8c09e8c851975b31f",
    "url": "https://github.com/doster00/dArkOS_rg52mini/releases/download/v1.10-rg43h/dArkOS_rg43h_ota_1.8_20261109033012-to-1.10_20261118143554.tar"
+  },
+  {
+   "device": "rg43h",
+   "version": "1.13",
+   "build_id": "20261127105458",
+   "from_version": "1.10",
+   "from_build_id": "20261118143554",
+   "datetime": 1795781847,
+   "filename": "dArkOS_rg43h_ota_1.10_20261118143554-to-1.13_20261127105458.tar",
+   "size": 201041920,
+   "sha256": "5d7430f632388726816dac32f7c732da704bd1b4c9c3d93aa5e9c3c8d46009e6",
+   "url": "https://github.com/doster00/dArkOS_rg52mini/releases/download/v1.13-rg43h/dArkOS_rg43h_ota_1.10_20261118143554-to-1.13_20261127105458.tar"
   }
  ]
 }
